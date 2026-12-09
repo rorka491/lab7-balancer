@@ -1,0 +1,14 @@
+[project]
+name = "balancer"
+version = "0.1.0"
+description = "Балансировщик нагрузки (Round Robin) для лабораторной работы"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.0,<4.0",
+    "dishka>=1.4,<2.0",
+    "requests>=2.31,<3.0",
+    "pydantic-settings>=2.0,<3.0",
+]
+
+[tool.uv]
+package = false
